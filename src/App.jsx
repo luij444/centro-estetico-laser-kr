@@ -7,7 +7,6 @@ import {
   Sparkles,
   CalendarDays,
   ArrowRight,
-  MapPin,
   Clock,
   MessageCircle
 } from "lucide-react";
@@ -363,6 +362,7 @@ Quedo pendiente de la confirmación de mi cita.`;
           </div>
         </section>
 
+
 {/* CONTACTO */}
 <section className="contact section" id="contacto">
 
@@ -420,17 +420,6 @@ Quedo pendiente de la confirmación de mi cita.`;
     </a>
 
     <div className="contact-link">
-      <MapPin />
-      <span>
-        <strong>Visítanos</strong>
-        <br />
-        Cra. 27 #71-62
-        <br />
-        Barranquilla, Atlántico
-      </span>
-    </div>
-
-    <div className="contact-link">
       <Clock />
       <span>
         <strong>Horario de atención</strong>
@@ -443,37 +432,8 @@ Quedo pendiente de la confirmación de mi cita.`;
 
   </div>
 
-  {/* MAPA A TODO EL ANCHO */}
-  <div className="contact-map">
-
-    <div className="map-heading">
-      <div>
-        <span className="section-label">ENCUÉNTRANOS</span>
-        <h3>Estamos en Barranquilla</h3>
-        <p>Cra. 27 #71-62, Barranquilla, Atlántico.</p>
-      </div>
-    </div>
-
-    <iframe
-      title="Ubicación Centro Estético Láser KR"
-      src="https://maps.google.com/maps?q=Cra.%2027%20%2371-62%2C%20Barranquilla%2C%20Atl%C3%A1ntico%2C%20Colombia&output=embed"
-      loading="lazy"
-      allowFullScreen
-      referrerPolicy="no-referrer-when-downgrade"
-    />
-
-    <a
-      href="https://www.google.com/maps/search/?api=1&query=Cra.+27+%2371-62%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
-      target="_blank"
-      rel="noopener noreferrer"
-      className="gold-button map-button"
-    >
-      Cómo llegar <ArrowRight size={17} />
-    </a>
-
-  </div>
-
 </section>
+
 
       </main>
 
